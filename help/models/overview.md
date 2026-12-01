@@ -36,9 +36,9 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: c75532d37a87f39cb61eabd58333b39895cf3a69
+source-git-commit: 1bd2c11ec0744af06004969d95344e421b7884bc
 workflow-type: tm+mt
-source-wordcount: '1329'
+source-wordcount: '1345'
 ht-degree: 0%
 ---
 # 모델 개요
@@ -82,6 +82,8 @@ Marketing Campaign Analytics의 모델은 마케팅 투자를 기반으로 지�
 
 * 미디어 및 마케팅 전략이 funnel 상위 목표에 기여한 사항
 * 어떤 미디어 및 마케팅 전략이 전환 목표에 간접 영향을 미쳤습니다. 상위 funnel 모델 가중치는 적절한 미디어 및 마케팅 전략에 더 높은 가중치를 부여하기 위해 하위 funnel 모델에 대한 입력입니다.
+
+[모델을 빌드](#build-models)할 때 전체 funnel 모델링을 구성합니다.
 
 ## 모델 구축
 
@@ -170,7 +172,7 @@ Marketing Campaign Analytics 인터페이스에서 현재 모델의 표를 보�
 
 1. 모델에 대해 ![자세히](/help/assets/icons/More.svg)를 선택하고 상황에 맞는 메뉴에서 **[!UICONTROL Duplicate]**&#x200B;을(를) 선택합니다.
 
-원래 모델 이름에 **[!UICONTROL (Copy)] (_n_)**&#x200B;이(가) 추가된 제안된 이름으로 새 모델을 만드는 단계로 리디렉션됩니다.
+원래 모델 이름에 **[!UICONTROL (Copy)](_n_)**&#x200B;이(가) 추가된 제안된 이름으로 새 모델을 만드는 단계로 리디렉션됩니다.
 
 ### 편집
 
@@ -196,7 +198,7 @@ Marketing Campaign Analytics 인터페이스에서 현재 모델의 표를 보�
 
      1. 드롭다운 메뉴에서 **[!UICONTROL Training frequency]**&#x200B;을(를) 선택합니다. **[!UICONTROL Monthly]**, **[!UICONTROL Quarterly]**, **[!UICONTROL Yearly]** 또는 **[!UICONTROL None]**.
 
-   * 전체 funnel 모델이 활성화되면 전체 funnel 속성 활성화 가 비활성화되어 표시됩니다. 이 설정은 수정할 수 없습니다.
+   * 전체 funnel 모델이 활성화된 경우 **[!UICONTROL Enable full funnel attribution]** 옵션이 비활성화됩니다. 모델에서 옵션이 활성화된 후에는 전체 funnel 모델링을 끌 수 없습니다.
 
    * [Customer Journey Analytics에서 점수 데이터를 사용할 수 있도록 설정](build.md#customer-journey-analytics)하려면 **[!UICONTROL Enable scores for Customer Journey Analytics]**&#x200B;을(를) 선택하십시오.
 
@@ -234,5 +236,5 @@ Marketing Campaign Analytics 인터페이스에서 현재 모델의 표를 보�
 
 1. 여러 모델을 선택합니다.
 1. 파란색 작업 표시줄에서 ![삭제](/help/assets/icons/Delete.svg) **[!UICONTROL Delete]**&#x200B;을(를) 선택하여 모델을 삭제합니다.
-1. **[!UICONTROL Delete *x *모델]**&#x200B;확인 대화 상자에서&#x200B;**[!UICONTROL Delete]**&#x200B;을(를) 선택하여 모델을 삭제합니다. 취소할&#x200B;**[!UICONTROL Cancel]**&#x200B;을(를) 선택하십시오.
+1. **[!UICONTROL Delete *x *모델]**확인 대화 상자에서&#x200B;**[!UICONTROL Delete]**을(를) 선택하여 모델을 삭제합니다. 취소할&#x200B;**[!UICONTROL Cancel]**을(를) 선택하십시오.
 
